@@ -3,11 +3,11 @@
     "devenv": {
       "locked": {
         "dir": "src/modules",
-        "lastModified": 1796740654,
-        "narHash": "sha256-GS9GgOOxmHND840C9dCrzW5W3h+AhOyv/QcPirlQDN4=",
+        "lastModified": 1796834468,
+        "narHash": "sha256-Wh7PJXsbUx22njMzc5Z73hfKUuaHgB94fQC9Q7tuuBk=",
         "owner": "cachix",
         "repo": "devenv",
-        "rev": "8df36949b795a417822b1ae48952e6d3e09fdb24",
+        "rev": "64c3745ead53e6f6d31cf9f3244ab800861c9409",
         "type": "github"
       },
       "original": {
@@ -55,11 +55,11 @@
     },
     "nodeNixpkgs": {
       "locked": {
-        "lastModified": 1796748791,
-        "narHash": "sha256-of1CGchW3PGO3AW0EL4DUy8DE/ZDXhESC7ItxxT2gVg=",
+        "lastModified": 1796844273,
+        "narHash": "sha256-IdUb1+0TYB0Chf/oDfzfrnKL9+Ghl7wIdzOwKKpPagg=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "9b7a246ea6958170268e5cfb31e383a8fd3f48d7",
+        "rev": "19ba937974e61eecae5c682850ad6c77fc03a5aa",
         "type": "github"
       },
       "original": {
